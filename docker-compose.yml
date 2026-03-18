@@ -1,0 +1,11 @@
+services:
+  api:
+    build: .
+    ports:
+      - "3000:3000"
+    volumes:
+      - .:/app
+      - /app/node_modules
+    environment:
+      - JWT_SECRET=f0233b4994263834ee732e1aad862d9d7b4d68d535fa1162f641d6417cb904bde678b2675b1fe9534195385cc538f34292061308757cfd0ba87ebcae83526d2e
+    restart: always
